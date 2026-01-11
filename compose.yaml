@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  mysql:
+    image: 'mysql:latest'
+    container_name: ad-service-db
+    environment:
+      - 'MYSQL_DATABASE=adservice'
+      - 'MYSQL_PASSWORD=1q2w3e4r!'
+      - 'MYSQL_ROOT_PASSWORD=1q2w3e4r!'
+    ports:
+      - '3306:3306'
